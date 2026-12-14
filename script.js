@@ -1,4 +1,4 @@
-const PHONE = "2001030753781"; // حط رقمك
+const PHONE = "201030753781"; // حط رقمك
 
 document.addEventListener("DOMContentLoaded", () => {
   const form = document.getElementById("form");
