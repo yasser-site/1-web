@@ -1,4 +1,4 @@
-const PHONE = "20083737373373"; 
+const PHONE = "20083737373"; 
 
 document.addEventListener("DOMContentLoaded", () => {
   const form = document.getElementById("form");
